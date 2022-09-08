@@ -4,4 +4,4 @@ To add a broker for a currency you can type its name or id in the add input:
 
 ![Id](https://user-images.githubusercontent.com/3354468/189010861-6357f820-096c-4c2f-8456-30bd90749fb1.png)
 
-## [I added the broker, what now?](i-added-the-broker-what-now)
+## [I added the broker, what now?](I-added-the-broker,-what-now%3F)
