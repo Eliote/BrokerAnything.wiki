@@ -1,4 +1,3 @@
-## Reputation Module:
 To add a broker for a reputation you type its name or id in the add input:
 
 ![Name](https://user-images.githubusercontent.com/3354468/189012091-60150e96-714a-4cbf-8876-c43a2dba955e.png)
