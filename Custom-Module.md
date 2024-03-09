@@ -1,3 +1,5 @@
+### Before creating a Custom Module, it's important to know that they require at least some knowledge in lua and WoW Addon API. (or trusting the code from someone else)
+
 ## Lets import a custom broker.
 
 First we type its name: (here "XP")
