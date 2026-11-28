@@ -1,4 +1,4 @@
-Now you can add it to an broker addon, like TitanPanel, and they should appear in its bar.
+Now you can add it to a broker addon, like TitanPanel, and they should appear in its bar.
 TitanPanel Example:
 
 **Menu:**
